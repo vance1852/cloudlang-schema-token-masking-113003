@@ -1,0 +1,64 @@
+{
+  "tokenBytes": {
+    "a": "7b226d6f6465223a2274657874222c2264617461223a22",
+    "b": "e8",
+    "c": "8ab1227d",
+    "d": "31327d",
+    "e": "227d",
+    "f": "5c22"
+  },
+  "budget": 4,
+  "events": [
+    {
+      "device": "generator",
+      "kind": "offers",
+      "ids": [
+        "a",
+        "d",
+        "STOP"
+      ]
+    },
+    {
+      "device": "generator",
+      "kind": "selected",
+      "id": "a"
+    },
+    {
+      "device": "generator",
+      "kind": "offers",
+      "ids": [
+        "b",
+        "d",
+        "e",
+        "STOP"
+      ]
+    },
+    {
+      "device": "generator",
+      "kind": "selected",
+      "id": "b"
+    },
+    {
+      "device": "generator",
+      "kind": "offers",
+      "ids": [
+        "c",
+        "e",
+        "STOP"
+      ]
+    },
+    {
+      "device": "generator",
+      "kind": "selected",
+      "id": "c"
+    },
+    {
+      "device": "generator",
+      "kind": "offers",
+      "ids": [
+        "STOP",
+        "f"
+      ]
+    }
+  ]
+}

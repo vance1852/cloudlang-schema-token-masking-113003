@@ -1,0 +1,5 @@
+record Result {
+  mode: literal("text" | "number");
+  data: when mode == "text" then string else integer;
+  note?: string;
+} stop only after complete;
